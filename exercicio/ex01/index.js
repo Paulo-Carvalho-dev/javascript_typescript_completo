@@ -1,0 +1,1 @@
+console.log('Meu nome é "Paulo". Estou aprendendo JavaScript ás', 9 ,'da noite!' );
