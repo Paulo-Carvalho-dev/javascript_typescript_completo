@@ -1,2 +1,5 @@
 .graphifyignore
 .graphify
+
+# graphify-axet
+.graphify/
