@@ -193,7 +193,7 @@ Este repositório utiliza como referência de aprendizado o curso:
 
 Instrutores: Luiz Otávio Miranda e Tales Calogi Malaquias.
 
-[Conheça o curso original](https://www.udemy.com/course/curso-de-javascript-moderno-do-basico-ao-avancado/)
+[Conheça o curso original](https://github.com/Paulo-Carvalho-dev?tab=repositories)
 
 Os códigos e exercícios aqui publicados fazem parte da minha prática e evolução nos estudos. Os materiais e conteúdos originais do curso pertencem aos seus respectivos autores.
 
