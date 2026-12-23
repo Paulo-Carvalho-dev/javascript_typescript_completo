@@ -6,3 +6,14 @@
 // 6. Case-sensitive.
 // 7. Não podemos modificar o valor de uma constantes.
 // 8. NÃO UTILIZE VAR UTILIZE CONST.
+
+const nome = 'João'; // Constantes sempre precisam ser inicializadas.
+console.log(nome);
+// nome = 'Pedro'; - não pode ser feito
+
+// Operador primera calculo em JS
+const primeiroNumero = 5;
+const segundoNumero = 10;
+
+const conta = primeiroNumero * segundoNumero
+console.log(conta)
