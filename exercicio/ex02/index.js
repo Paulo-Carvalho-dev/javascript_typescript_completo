@@ -6,9 +6,9 @@ const nome = 'Paulo';
 const sobrenome = 'Carvalho';
 let anoDeNacimento = 1989;
 const peso = 94;
-const altura = 1.80;
-let imc = peso / (altura * altura);
+const alturaEmM = 1.80;
+let imc = peso / (alturaEmM * alturaEmM);
 
 console.log(nome, sobrenome, 'tem', (2026 - anoDeNacimento), 'anos, pesa', peso, 'Kg');
 console.log(nome, sobrenome, 'nasceu em', anoDeNacimento);
-console.log('tem', altura, 'altura e seu imc é de', imc);
+console.log('tem', alturaEmM, 'altura e seu imc é de', imc);
