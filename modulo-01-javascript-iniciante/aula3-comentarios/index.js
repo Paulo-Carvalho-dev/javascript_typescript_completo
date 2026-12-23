@@ -6,3 +6,10 @@ console.log('Linha 2');
 console.log('Linha 3'); // éssa é a linha 3
 console.log('Linha 4');
 // Aqui tem outro comentario
+
+/*
+Comentario de bloco
+ 
+Aqui tem uma comentario
+para docuemntar seu codigo
+*/
