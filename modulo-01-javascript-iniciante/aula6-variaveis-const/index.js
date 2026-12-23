@@ -32,3 +32,4 @@ console.log(resultadoQuadriplicado);
 // console.log(typeof primeiroNumero);
 
 console.log(primeiroNumero + segundoNumero); // concatenação
+console.log(typeof (primeiroNumero + segundoNumero));
