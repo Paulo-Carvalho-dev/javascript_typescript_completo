@@ -12,8 +12,23 @@ console.log(nome);
 // nome = 'Pedro'; - não pode ser feito
 
 // Operador primera calculo em JS
-const primeiroNumero = 5;
+// + - * /
+// String = Texto | Number = Número
+const primeiroNumero ='5'; // Number
 const segundoNumero = 10;
 
-const conta = primeiroNumero * segundoNumero
-console.log(conta)
+const resultado = primeiroNumero * segundoNumero;
+const resultadoDuplicado = resultado * 2;
+const resultadoTriplicado = resultado * 3;
+// Cuidado o perdemos o valor do resultadoQuadriplicado
+let resultadoQuadriplicado = resultado * 4;
+resultadoQuadriplicado = resultadoQuadriplicado + 10;
+
+console.log(resultado);
+console.log(resultadoDuplicado);
+console.log(resultadoTriplicado);
+console.log(resultadoQuadriplicado);
+
+// console.log(typeof primeiroNumero);
+
+console.log(primeiroNumero + segundoNumero); // concatenação
